@@ -23,7 +23,7 @@
 ###   2. Now, Calculate VCd using the scale of the diagram 
 ###   3. Finally, calculate ωcd from the relation v = rω 
 ###   Thus, link CD revolves with ωcd = 4 rad/s (clockwise about D) 
-#PROCEDURE
+###PROCEDURE
 <img width="1910" height="1073" alt="Screenshot 2026-12-01 133816" src="https://github.com/user-attachments/assets/56089714-1f5e-470c-ad5c-a696d20513ac" />
 
 
