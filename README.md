@@ -17,19 +17,13 @@
 ###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
 ###  ●	Dependencies: Microsoft .Net 2.0 framework
 ###  ●	Mini Drafter.
-###  ●	Geometry instruments.
-
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)  
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/76094ae8-a8af-48f3-b2c4-472ab800cc8e)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/cb44fabe-6e16-4550-a2ec-4ee0f4cb6774)
+###  ●	Geometry instruments
 
 ###   1. First measure cd from velocity diagram  
 ###   2. Now, Calculate VCd using the scale of the diagram 
 ###   3. Finally, calculate ωcd from the relation v = rω 
 ###   Thus, link CD revolves with ωcd = 4 rad/s (clockwise about D) 
+#PROCEDURE
 <img width="1910" height="1073" alt="Screenshot 2026-12-01 133816" src="https://github.com/user-attachments/assets/56089714-1f5e-470c-ad5c-a696d20513ac" />
 
 
